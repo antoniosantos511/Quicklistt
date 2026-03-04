@@ -1,0 +1,295 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Arial", sans-serif;
+}
+
+body {
+    background: #ffffff;
+}
+
+.header {
+    width: 100%;
+    background: #2200ff;
+    padding: 28px 0;
+    border-bottom: 4px solid #000000;
+    box-shadow: 0 3px 8px #0003;
+}
+
+.header-container {
+    width: 100%;
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 0 40px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    text-decoration: none;
+}
+
+.logo img {
+    width: 95px;
+}
+
+.logo span {
+    font-size: 34px;
+    font-weight: bold;
+    color: #ffffff;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+
+nav ul {
+    display: flex;
+    gap: 45px;
+    list-style: none;
+}
+
+nav ul li a {
+    color: #ffffff;
+    font-weight: bold;
+    font-size: 18px;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+nav ul li a:hover {
+    color: #000;
+    transform: translateY(-2px);
+}
+
+
+
+.voltar {
+    max-width: 900px;
+    margin: 30px auto 10px auto;
+}
+
+.voltar a {
+    color: #ff0000;
+    font-size: 16px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.voltar a:hover {
+    text-decoration: underline;
+}
+
+
+/* =PRINCIPAL= */
+.conteudo {
+    max-width: 900px;
+    margin: 60px auto;
+    padding: 40px;
+    padding-bottom: 140px;
+    /* 👈 espaço pros botões */
+    background: #ffffff;
+    border-radius: 15px;
+    box-shadow: 0px 0px 20px rgba(0, 0, 0, 0.74);
+
+    position: relative;
+}
+
+
+
+.conteudo h1 {
+    color: #2200ff;
+    margin-bottom: 25px;
+    font-size: 30px;
+    font-weight: bold;
+    text-align: center;
+}
+
+
+
+.campo-add {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 30px;
+}
+
+.campo-add input {
+    flex: 1;
+    padding: 14px;
+    border-radius: 10px;
+    border: 2px solid #c7d2fe;
+    font-size: 17px;
+    outline: none;
+    transition: .2s;
+}
+
+.campo-add input:focus {
+    border-color: #2200ff;
+}
+
+.campo-add button {
+    background: #2200ff;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    border: none;
+    padding: 14px 22px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.25s;
+}
+
+.campo-add button:hover {
+    background: #1500b9;
+    transform: scale(1.05);
+}
+
+
+.lista {
+    list-style: none;
+}
+
+.lista li {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+
+    padding: 14px;
+    margin-bottom: 14px;
+    background: #f5f7ff;
+    border: 1px solid #d0d8ff;
+    border-radius: 10px;
+
+    transition: .2s;
+}
+
+.lista li:hover {
+    background: #ebf0ff;
+}
+
+
+.produto-img {
+    width: 50px;
+    height: 50px;
+    border-radius: 10px;
+    object-fit: cover;
+}
+
+
+.lista li span {
+    flex: 1;
+    font-size: 17px;
+}
+
+.delete {
+    background: none;
+    border: none;
+    color: #e63946;
+    font-size: 22px;
+    cursor: pointer;
+    transition: .2s;
+}
+
+.delete:hover {
+    color: red;
+    transform: scale(1.1);
+}
+
+/* ================= FOOTER ============== */
+footer {
+    width: 100%;
+    background: #2200ff;
+    text-align: center;
+    color: white;
+    padding: 80px 20px;
+    margin-top: 60px;
+    box-shadow: 0 -3px 6px #0002;
+}
+
+footer .footer-container {
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+@media (max-width: 900px) {
+
+    .header-container {
+        flex-direction: column;
+        gap: 25px;
+    }
+
+    nav ul {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .logo img {
+        width: 70px;
+    }
+
+    .conteudo {
+        margin: 30px 15px;
+        padding: 30px;
+    }
+}
+
+.ver-mais {
+    display: block;
+    margin: 25px auto 0;
+    padding: 12px 25px;
+    background: #000000;
+    color: #fff;
+    border: none;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.2s;
+    text-transform: lowercase;
+}
+
+.ver-mais:hover {
+    background: #0800ff;
+}
+
+/* Botão INÍCIO */
+.botao-topo,
+.fechar-lista {
+    position: absolute;
+    left: 20px;
+
+    background-color: #000000;
+    color: white;
+    border: none;
+    padding: 12px 18px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+    transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+/* topo fica acima */
+.botao-topo {
+    bottom: 80px;
+}
+
+/* finalizar lista fica embaixo */
+.fechar-lista {
+    bottom: 20px;
+    font-weight: bold;
+    background-color: #e63946;
+}
+
+.botao-topo:hover,
+.fechar-lista:hover {
+    transform: scale(1.05);
+    opacity: 0.9;
+}

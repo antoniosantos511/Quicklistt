@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" type="image/png" href="imagem/logo.png">
+    <title>Quicklist</title>
+</head>
+
+<body>
+    <header class="header">
+        <div class="header-container">
+            <a href="index.html" class="logo">
+                <img src="imagem/logo.png" alt="Quicklist Logo">
+            </a>
+            <nav class="menu">
+                <ul>
+                    <li><a href="#">Criar conta</a></li>
+                    <li><a href="../src/listas/listas.html">listas</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+
+    <main class="conteudo">
+        <h1>Compras da semana</h1>
+        <input type="text" id="busca" placeholder="Buscar alimento...">
+        <button id="buscar">Buscar</button>
+
+        <ul id="resultados"></ul>
+
+        <ul class="lista">
+
+        </ul>
+        <button class="ver-mais">ver mais</button>
+
+        <button class="botao-topo">topo</button>
+
+        <button class="fechar-lista">Finalizar lista</button>
+    </main>
+
+    <!-- JS SEMPRE AQUI -->
+    <script src="scripts.js"></script>
+</body>
+</html>
